@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>UniResolve - Campus Complaint &amp; Resolution System</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-error-container":"#93000a","inverse-primary":"#b6c4ff","on-secondary-fixed-variant":"#004395","on-primary-fixed-variant":"#264191","surface-container-lowest":"#ffffff","on-primary-fixed":"#00164e","secondary-fixed-dim":"#adc6ff","on-error":"#ffffff","secondary-container":"#2170e4","on-tertiary-container":"#9dadc6","on-tertiary-fixed-variant":"#38485d","surface-tint":"#4059aa","on-secondary":"#ffffff","tertiary":"#1b2b3f","surface-container-highest":"#e0e3e5","surface-bright":"#f7f9fb","error-container":"#ffdad6","surface-variant":"#e0e3e5","on-background":"#191c1e","surface-container-low":"#f2f4f6","primary-fixed":"#dce1ff","on-primary-container":"#90a8ff","on-tertiary":"#ffffff","tertiary-fixed":"#d3e4fe","on-secondary-fixed":"#001a42","error":"#ba1a1a","primary-container":"#1e3a8a","on-primary":"#ffffff","on-secondary-container":"#fefcff","on-surface-variant":"#444651","tertiary-container":"#314156","on-tertiary-fixed":"#0b1c30","outline-variant":"#c5c5d3","on-surface":"#191c1e","background":"#f7f9fb","primary":"#00236f","surface":"#f7f9fb","tertiary-fixed-dim":"#b7c8e1","primary-fixed-dim":"#b6c4ff","secondary-fixed":"#d8e2ff","surface-dim":"#d8dadc","secondary":"#0058be","surface-container-high":"#e6e8ea","inverse-on-surface":"#eff1f3","surface-container":"#eceef0","outline":"#757682","inverse-surface":"#2d3133"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-xl":"2.5rem","space-md":"1rem","gutter-lg":"2rem","gutter":"1.5rem","space-sm":"0.5rem","margin":"1.5rem","margin-lg":"3rem","margin-sm":"1rem","gutter-sm":"1rem","space-xs":"0.25rem","space-lg":"1.5rem"},fontFamily:{"title-sm":["Inter"],"headline-md":["Plus Jakarta Sans"],"body-lg":["Inter"],"body-sm":["Inter"],"headline-sm":["Plus Jakarta Sans"],"label-md":["Inter"],"headline-lg":["Plus Jakarta Sans"],"body-md":["Inter"],"label-lg":["Inter"],"headline-xl":["Plus Jakarta Sans"],"label-sm":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"title-md":["Plus Jakarta Sans"]},fontSize:{"title-sm":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-xl-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],"title-md":["18px",{"lineHeight":"26px","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-gutter-lg flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-lg flex-shrink-0"><div class="flex items-center gap-space-sm"><img alt="UniResolve Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCP4O_QSFtKwqvag4vH54v2b2UDDmwuYZzyWN30zsrchtw7exGi7fFkFs3GZhupoGX2e3e5UvEsTdqy7RIzpgjZeqhPpnC48sOoAtRngZme9cxj8hDWENErczcKmtsm3hiWClTqHS-2JOm91icaRZbfDdlEwMfNW3w1LQf0cErPVlXHJsBplCujreDSWVY7WQsFWxdK6BP3jIE6PzsdXL6awpW7SUdofnBhSBc7LkV5"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-primary leading-none">UniResolve</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-0.5">State University Campus Care</span></div></div><nav class="hidden xl:flex items-center gap-space-xs p-1 bg-surface-container-low rounded-xl" data-active-classes="bg-primary text-on-primary font-bold shadow-sm"><a aria-current="page" class="px-space-md py-space-sm rounded-lg transition-colors whitespace-nowrap bg-primary text-on-primary font-bold shadow-sm" data-path="new-report" href="#">New Report</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="track-my-reports" href="#">Track My Reports</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="staff-resolver-portal" href="#">Staff Resolver Portal</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="campus-transparency" href="#">Campus Transparency</a></nav></div><div class="flex items-center gap-space-md flex-shrink-0"><a class="hidden sm:flex items-center gap-space-xs px-space-md py-space-sm rounded-full bg-error-container text-on-error-container hover:bg-error hover:text-on-error transition-all font-label-lg text-label-lg" href="tel:4444"><span class="material-symbols-outlined text-base">emergency</span><span>Campus Security: Ext. 4444</span></a><div class="flex items-center gap-1 bg-surface-container-low px-space-xs py-1 rounded-lg"><button class="px-2 py-0.5 rounded font-label-sm text-label-sm text-primary font-bold bg-surface-container-lowest shadow-sm" type="button">EN</button><button class="px-2 py-0.5 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">ES</button><button class="px-2 py-0.5 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">中文</button></div><button aria-label="Notifications" class="relative p-2 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span></button><div class="flex items-center gap-space-sm pl-space-xs py-1 pr-space-md bg-surface-container-low rounded-full"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyxHjd3dDx7kHaJ42t1aQwu1l_PEq0W14raYeSTbIZ2HGuRfSlGRySYHx94KXbPZQ89JgGftnIKvalgFbutjcS_JoxNKH-Q-xRVAcjtw_Pduy_Axmgl6NRY6eyhqVKAFQzlleJiL9ysaIypH87iewf66NxIvhTr5lRlr3Q-MA5QWrqaTRM_pYxB2ufQx5RmwUK43VIV3NHRUIUcclxGymY940uYCMHsJS1nQ6Y-yQ"/><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface font-semibold leading-tight">Student Session</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Reg #2023-CS-0841</span></div></div></div></div></header><main class="w-full pt-20 bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- Urgent Safety Warning Banner -->
+<div class="w-full bg-error-container text-on-error-container px-margin py-space-md shadow-sm">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-error text-on-error flex items-center justify-center flex-shrink-0 animate-pulse">
+<span class="material-symbols-outlined text-title-md">fmd_bad</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-error leading-tight tracking-tight">Immediate Safety Risk or Medical Emergency?</span>
+<span class="font-body-sm text-body-sm text-on-error-container font-medium">Do NOT submit this intake form. Real-time campus safety units do not monitor this queue synchronously.</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto justify-end">
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded bg-error text-on-error hover:bg-error/90 transition-all font-label-lg text-label-lg shadow-sm whitespace-nowrap" href="tel:5550199">
+<span class="material-symbols-outlined text-base">call</span>
+<span>Campus Police: (555) 0199</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded bg-on-error-container text-surface-container-lowest hover:bg-on-error-container/90 transition-all font-label-lg text-label-lg whitespace-nowrap" href="tel:911">
+<span>Call 911</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Intake Workspace Content -->
+<div class="w-full max-w-7xl mx-auto px-gutter-lg py-margin-lg">
+<!-- Breadcrumb & Case Lead-In -->
+<div class="flex flex-col md:flex-row md:items-end justify-between pb-space-lg gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<span>Campus Care</span>
+<span>/</span>
+<span>Resolution Intake</span>
+<span>/</span>
+<span class="text-primary font-bold">New Grievance or Operational Ticket</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Lodge a Campus Issue</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Submit institutional requests, infrastructure faults, or strictly confidential academic concerns with SLA tracking.</p>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container px-space-md py-space-sm rounded text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-title-md">schedule</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Estimated Intake Review</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">4.2 Hours Avg. Response</span>
+</div>
+</div>
+</div>
+<!-- Asymmetric 12-Column Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+<!-- Left Column: Primary Intake Stepper Form (7 cols) -->
+<form class="lg:col-span-7 flex flex-col gap-space-lg" id="grievanceForm" onsubmit="event.preventDefault(); handleFormSubmit();">
+<!-- STEP 1: Privacy & Identity Selection -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center font-bold">1</span>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">Identity &amp; Privacy Tier</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider bg-surface-container px-2 py-0.5 rounded">Required</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md mt-space-xs">
+<!-- Official Identity -->
+<label class="relative flex flex-col p-space-md rounded cursor-pointer transition-all bg-primary/5 shadow-sm" id="identity-official">
+<div class="flex items-start justify-between">
+<div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">verified_user</span>
+</div>
+<input checked="" class="w-4 h-4 text-primary focus:ring-primary" name="reporting_identity" onchange="updateIdentityStyle(this)" type="radio" value="official"/>
+</div>
+<span class="font-title-sm text-title-sm text-primary font-bold mt-space-sm">Official Identity</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Reg #2023-CS-0841</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs leading-relaxed">
+                Direct SMS updates, in-app messaging with caseworkers, and seamless credentialed verification for fast resolution.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1 text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm">notifications_active</span>
+<span>Push &amp; Email alerts enabled</span>
+</div>
+</label>
+<!-- Anonymous Identity -->
+<label class="relative flex flex-col p-space-md rounded cursor-pointer transition-all bg-surface-container-low hover:bg-surface-container" id="identity-anonymous">
+<div class="flex items-start justify-between">
+<div class="w-8 h-8 rounded bg-surface-container-highest text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">visibility_off</span>
+</div>
+<input class="w-4 h-4 text-primary focus:ring-primary" name="reporting_identity" onchange="updateIdentityStyle(this)" type="radio" value="anonymous"/>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface font-bold mt-space-sm">Anonymous Report</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Identity Stripped &amp; Hash-Encrypted</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs leading-relaxed">
+                Personal credentials hidden from reviewers. You will receive a unique cryptographic token for manual status lookups.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm">vpn_key</span>
+<span>Token lookup required</span>
+</div>
+</label>
+</div>
+</div>
+<!-- STEP 2: Category Selector -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center font-bold">2</span>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">Issue Category</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Select standard or confidential stream</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm" id="categoryContainer">
+<!-- Category 1 -->
+<label class="category-card p-space-md rounded cursor-pointer bg-primary/5 flex items-start gap-space-sm transition-all" onclick="selectCategory(this, 'facilities')">
+<input checked="" class="sr-only" name="category" type="radio" value="facilities"/>
+<div class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">handyman</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-primary font-bold">Facilities &amp; Infrastructure</span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Damaged seating, broken HVAC/AC, structural leaks, elevator downtime</span>
+</div>
+</label>
+<!-- Category 2 -->
+<label class="category-card p-space-md rounded cursor-pointer bg-surface-container-low hover:bg-surface-container flex items-start gap-space-sm transition-all" onclick="selectCategory(this, 'technology')">
+<input class="sr-only" name="category" type="radio" value="technology"/>
+<div class="w-10 h-10 rounded bg-surface-container-highest text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">wifi_tethering_error</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Technology &amp; Wi-Fi</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Campus eduroam dropouts, lab workstations, auditorium audio/visual units</span>
+</div>
+</label>
+<!-- Category 3 -->
+<label class="category-card p-space-md rounded cursor-pointer bg-surface-container-low hover:bg-surface-container flex items-start gap-space-sm transition-all" onclick="selectCategory(this, 'hygiene')">
+<input class="sr-only" name="category" type="radio" value="hygiene"/>
+<div class="w-10 h-10 rounded bg-surface-container-highest text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">sanitizer</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Hygiene &amp; Cleanliness</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Restroom sanitation, waste management, cafeteria safety, purified water coolers</span>
+</div>
+</label>
+<!-- Category 4 -->
+<label class="category-card p-space-md rounded cursor-pointer bg-surface-container-low hover:bg-surface-container flex items-start gap-space-sm transition-all" onclick="selectCategory(this, 'academic')">
+<input class="sr-only" name="category" type="radio" value="academic"/>
+<div class="w-10 h-10 rounded bg-tertiary-container text-on-tertiary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">school</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Academic Concerns</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-semibold">Ombudsman</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Grading transparency, course delivery, syllabus deviations, exam disputes</span>
+</div>
+</label>
+<!-- Category 5: Safety & Harassment (Full width within grid) -->
+<label class="category-card md:col-span-2 p-space-md rounded cursor-pointer bg-surface-container-low hover:bg-surface-container flex items-start gap-space-sm transition-all" onclick="selectCategory(this, 'safety')">
+<input class="sr-only" name="category" type="radio" value="safety"/>
+<div class="w-10 h-10 rounded bg-error-container text-error flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">security</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Safety, Harassment &amp; Integrity Violations</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-error-container text-on-error-container font-semibold">Strict Confidentiality</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Title IX, intimidation, hostel harassment, ethics non-compliance. Automatically isolated to senior ombudspersons.</span>
+</div>
+</label>
+</div>
+</div>
+<!-- STEP 3: Location Details with Campus Map Link -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center font-bold">3</span>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">Incident Location</h2>
+</div>
+<button class="inline-flex items-center gap-1 text-primary hover:text-secondary font-label-sm text-label-sm font-semibold transition-colors" onclick="toggleMapModal()" type="button">
+<span class="material-symbols-outlined text-base">pin_drop</span>
+<span>Open Campus Floor Navigator</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Campus Zone -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Campus Quadrant / Zone</label>
+<select class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="zoneSelect">
+<option selected="" value="central">Central Academic Core (Quadrangles A &amp; B)</option>
+<option value="north">North Engineering &amp; Computing Precinct</option>
+<option value="south">South Residence Halls &amp; Dining Commons</option>
+<option value="east">East Health Sciences &amp; Biotech Complex</option>
+<option value="west">West Athletics &amp; Recreational Grounds</option>
+</select>
+</div>
+<!-- Building Name -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Building or Facility</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="buildingInput" placeholder="e.g. Rutherford Hall" type="text" value="Central Auditorium Complex"/>
+</div>
+<!-- Floor Level -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Floor Level</label>
+<select class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="floorSelect">
+<option value="b1">Basement Level 1 (Service / Utility)</option>
+<option value="g">Ground Floor / Atrium</option>
+<option selected="" value="2">Floor 2 (Auditorium Tier 1 &amp; Balcony)</option>
+<option value="3">Floor 3 (Seminar Suites 301-340)</option>
+<option value="4">Floor 4 (Departmental Chambers)</option>
+</select>
+</div>
+<!-- Room / Space Specifier -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Specific Room, Lab, or Landmark</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="roomInput" placeholder="e.g. Lecture Hall 204 or Restroom 2A" type="text" value="Auditorium Hall B - Row 4"/>
+</div>
+</div>
+<!-- Mini Campus Zone Map Visual Strip -->
+<div class="w-full bg-surface-container rounded p-space-sm flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-xl">navigation</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pinned: <strong>Central Auditorium Complex • 2nd Floor • Hall B</strong></span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-lowest text-primary font-bold">Zone Verified</span>
+</div>
+</div>
+<!-- STEP 4: Issue Description & Urgency -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center font-bold">4</span>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">Issue Description &amp; Urgency</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Provide concise, verifiable facts</span>
+</div>
+<!-- Subject Title with Quick Prompts -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Summary Headline</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="titleCharCount">34/120</span>
+</div>
+<input class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all font-semibold" id="issueTitle" maxlength="120" oninput="updateCharCount(this, 'titleCharCount', 120)" placeholder="Brief summary of the breakdown or grievance..." type="text" value="Broken fold-out desk hinge on seat 4B"/>
+</div>
+<!-- Detailed narrative textarea -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Detailed Description</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="descCharCount">168/1500</span>
+</div>
+<textarea class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all leading-relaxed" id="issueDescription" maxlength="1500" oninput="updateCharCount(this, 'descCharCount', 1500)" placeholder="State relevant details: When was it first observed? Does it pose a physical hazard? What equipment serial or seating identifier is involved?" rows="4">The wooden writing arm on seat 4B (Row 4, aisle left) has a snapped metal hinge screw. It tilts downward under any laptop weight and has sharp burrs exposed on the underside.</textarea>
+<div class="flex flex-wrap items-center gap-space-xs mt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Auto-tags:</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">#SeatingHazard</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">#CentralAuditorium</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">#MechanicalRepair</span>
+</div>
+</div>
+<!-- Urgency Level Selection -->
+<div class="flex flex-col gap-space-xs mt-space-sm">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Impact &amp; Urgency Tier</label>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<!-- Low -->
+<label class="urgency-choice flex flex-col p-space-md rounded cursor-pointer bg-surface-container-low hover:bg-surface-container transition-all" onclick="selectUrgency(this)">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Low Priority</span>
+<input class="sr-only" name="urgency" type="radio" value="low"/>
+<span class="w-3 h-3 rounded-full bg-outline-variant"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">Cosmetic / Routine</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Non-blocking repair or general suggestion for improvement.</p>
+</label>
+<!-- Medium (Selected) -->
+<label class="urgency-choice flex flex-col p-space-md rounded cursor-pointer bg-primary text-on-primary shadow-sm transition-all" onclick="selectUrgency(this)">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold">Medium Priority</span>
+<input checked="" class="sr-only" name="urgency" type="radio" value="medium"/>
+<span class="w-3 h-3 rounded-full bg-secondary-fixed"></span>
+</div>
+<span class="font-label-sm text-label-sm text-primary-fixed mt-1">Class/Study Disruption</span>
+<p class="font-body-sm text-body-sm text-surface-container-lowest/80 mt-space-xs">Directly impedes classroom learning, lab exercises, or daily comfort.</p>
+</label>
+<!-- High -->
+<label class="urgency-choice flex flex-col p-space-md rounded cursor-pointer bg-surface-container-low hover:bg-surface-container transition-all" onclick="selectUrgency(this)">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">High Priority</span>
+<input class="sr-only" name="urgency" type="radio" value="high"/>
+<span class="w-3 h-3 rounded-full bg-error"></span>
+</div>
+<span class="font-label-sm text-label-sm text-error mt-1">Active Safety Hazard</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Immediate structural risk, exposed wiring, major environmental hazard.</p>
+</label>
+</div>
+</div>
+</div>
+<!-- STEP 5: Evidence & File Attachments -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center font-bold">5</span>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">Supporting Photos &amp; Documents</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">PNG, JPG, PDF up to 15MB total</span>
+</div>
+<!-- Drop Area -->
+<div class="p-space-lg rounded bg-surface-container-low hover:bg-surface-container transition-all flex flex-col items-center justify-center text-center cursor-pointer" id="dropzone">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest text-primary flex items-center justify-center mb-space-sm">
+<span class="material-symbols-outlined text-2xl">add_photo_alternate</span>
+</div>
+<div class="flex items-center gap-1 font-label-lg text-label-lg text-primary font-bold">
+<span>Click to select attachments</span>
+<span class="text-on-surface-variant font-normal">or drop files directly</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Photographs assist facilities personnel in dispatching correct repair parts on first visit</span>
+</div>
+<!-- Staged Files Preview List -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Attached Evidence (2 Items)</span>
+<!-- File 1 with Thumbnail -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded">
+<div class="flex items-center gap-space-sm min-w-0">
+<img class="w-12 h-12 object-cover rounded flex-shrink-0" data-alt="High-resolution close-up photograph of a snapped metal hinge beneath a university auditorium fold-out seat desk, natural lighting, sharp mechanical detail showing stripped threading and dark university wood finishes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYnH8ttZK1G5vEiQNTJgrm-kuaUEIl4jNEx_vt1Sp15UE3ZvviwTcoUAoP2vlHNqnvJVGl4fmtxrQGGODu8OwXKJ2WaVVYrhlsC9PvSADsEIwZ6-2GR2psCBoeU9kM3BcgTJAdUOSTUImIOwpWUoWeeXqXBNsoAvFtDoAOvKSq6e2tdgn7IDEl8Q1zS7VALvwSGt2fkUNhXZh2pRJRVKU9QEQDiF65GyH5FByc4-c"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-bold text-on-surface truncate">broken_chair_auditorium_B_detail.jpg</span>
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+<span>2.4 MB</span>
+<span>•</span>
+<span class="text-secondary font-semibold">EXIF Scrubbed</span>
+<span>•</span>
+<span class="text-primary font-medium">Ready</span>
+</div>
+</div>
+</div>
+<button aria-label="Remove file" class="text-on-surface-variant hover:text-error p-1 rounded transition-colors" type="button">
+<span class="material-symbols-outlined text-title-sm">close</span>
+</button>
+</div>
+<!-- File 2 with Thumbnail -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded">
+<div class="flex items-center gap-space-sm min-w-0">
+<img class="w-12 h-12 object-cover rounded flex-shrink-0" data-alt="Wide contextual shot of university auditorium rows in warm interior lecture hall lighting, showing lecture stage blurred in background and chair 4B marked with caution tape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw-FvnB06lejsjYbJeZmknJWh_xX6ZMRbJyiAhHbM6jXRdxWmWeaytwH94p1lFpwe1CmFwIqlMNldDFmx0xWEpBbDOpMczhPkAdUAOrvBifvghDXJdZCG20MEtEC_CNhUPAMgMGTIFSh3RqXnMYgzA4FSaf1jYAFkddkMBUCN28gav7yvya8QT-dw37Nd1jJahr4fYyOQOSrgzHDNfb7uiKxJMZ9rVubUVzo-DRuQ"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-bold text-on-surface truncate">auditorium_row4_wide_perspective.jpg</span>
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+<span>3.8 MB</span>
+<span>•</span>
+<span class="text-secondary font-semibold">EXIF Scrubbed</span>
+<span>•</span>
+<span class="text-primary font-medium">Ready</span>
+</div>
+</div>
+</div>
+<button aria-label="Remove file" class="text-on-surface-variant hover:text-error p-1 rounded transition-colors" type="button">
+<span class="material-symbols-outlined text-title-sm">close</span>
+</button>
+</div>
+</div>
+</div>
+<!-- STEP 6: Submission & Honor Code Declaration -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col gap-space-md">
+<label class="flex items-start gap-space-sm cursor-pointer select-none">
+<input checked="" class="mt-1 w-5 h-5 rounded text-primary focus:ring-primary" id="honorDeclaration" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">University Integrity &amp; Truthful Intake Declaration</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-normal">
+                I hereby attest that the information provided in this grievance or maintenance report is factual to the best of my knowledge and submitted in compliance with the State University Student Code of Conduct and Administrative Integrity Charter.
+              </p>
+</div>
+</label>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary text-base">lock</span>
+<span>256-bit TLS encrypted transaction</span>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<button class="w-full sm:w-auto px-space-lg py-space-sm rounded bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">
+                Save Draft
+              </button>
+<button class="w-full sm:w-auto px-space-xl py-space-sm rounded bg-primary hover:bg-secondary text-on-primary font-label-lg text-label-lg font-bold shadow-md transition-all flex items-center justify-center gap-space-xs" id="submitBtn" type="submit">
+<span class="material-symbols-outlined text-title-sm">send</span>
+<span>Submit Verified Complaint</span>
+</button>
+</div>
+</div>
+</div>
+</form>
+<!-- Right Column: Contextual Intelligence & Operational Guidance (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<!-- Live Duplicate Detection Card -->
+<div class="bg-surface-container-lowest rounded p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-title-sm">hub</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary font-bold">Live Duplicate Radar</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Active tickets near Central Auditorium</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-bold">2 Related</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Facilities engineers have already received reports matching your location. You can upvote these tickets to escalate scheduling without creating a duplicate case.
+          </p>
+<div class="flex flex-col gap-space-sm">
+<!-- Active Ticket 1 -->
+<div class="p-space-md rounded bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary">#FAC-2024-8841</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-semibold">Under Inspection</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Row 4 chair hinge broken &amp; jagged edge</span>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mt-1">
+<span>Submitted 3 hrs ago • 6 students affected</span>
+<button class="inline-flex items-center gap-1 text-primary hover:text-secondary font-bold" onclick="upvoteTicket(this)" type="button">
+<span class="material-symbols-outlined text-base">thumb_up</span>
+<span>Upvote (+8)</span>
+</button>
+</div>
+</div>
+<!-- Active Ticket 2 -->
+<div class="p-space-md rounded bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary">#FAC-2024-8829</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-semibold">Work Order Dispatched</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Auditorium Hall B primary AC zone cooling failure</span>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mt-1">
+<span>Technician on site • Est. completion 4:30 PM</span>
+<button class="inline-flex items-center gap-1 text-primary hover:text-secondary font-bold" onclick="upvoteTicket(this)" type="button">
+<span class="material-symbols-outlined text-base">thumb_up</span>
+<span>Upvote (+21)</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Privacy & Policy Guarantee Card -->
+<div class="bg-surface-container-lowest rounded p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-title-sm">shield</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-label-lg text-label-lg text-primary font-bold">Institutional Privacy Guarantee</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Statutory Protections &amp; Routing Rules</span>
+</div>
+</div>
+<div class="space-y-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-title-sm mt-0.5">policy</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">FERPA &amp; Whistleblower Coverage</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Academic feedback, harassment disclosures, and grade grievances cannot be accessed by general staff or department heads directly implicated.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-title-sm mt-0.5">gavel</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Independent Ombudsman Access</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Academic reports route strictly to the neutral Dean of Students Ombudsman Council for impartial preliminary assessment.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-title-sm mt-0.5">encrypted</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Immutable Audit Logging</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Every view, assignment handoff, and status progression is cryptographically signed and permanent.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container p-space-sm rounded flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Ombudsman Inquiries: ombuds@stateuniv.edu</span>
+<span class="material-symbols-outlined text-base">verified</span>
+</div>
+</div>
+<!-- Expected Resolution Timelines & Visual Chart -->
+<div class="bg-surface-container-lowest rounded p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-title-sm">hourglass_top</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-label-lg text-label-lg text-primary font-bold">Campus SLA Targets</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Current Academic Term Benchmarks</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">96.4% on-time</span>
+</div>
+<!-- Timeline Category Gauges (Inline SVGs) -->
+<div class="flex flex-col gap-space-md">
+<!-- Wi-Fi & IT -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-semibold">IT, Projectors &amp; Eduroam Wi-Fi</span>
+<span class="text-primary font-bold">≤ 12 Hours (Current: 8.2 hrs)</span>
+</div>
+<div class="w-full h-2 rounded bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded" style="width: 85%;"></div>
+</div>
+</div>
+<!-- Facilities & Physical Repairs -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-semibold">Facilities, Seating &amp; HVAC</span>
+<span class="text-primary font-bold">24 – 48 Hours (Current: 28 hrs)</span>
+</div>
+<div class="w-full h-2 rounded bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded" style="width: 72%;"></div>
+</div>
+</div>
+<!-- Sanitation & Water -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-semibold">Hygiene, Waste &amp; Restrooms</span>
+<span class="text-primary font-bold">≤ 6 Hours (Current: 3.1 hrs)</span>
+</div>
+<div class="w-full h-2 rounded bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary-container rounded" style="width: 94%;"></div>
+</div>
+</div>
+<!-- Academic Concerns -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-semibold">Academic Grievance (Committee Review)</span>
+<span class="text-primary font-bold">3 – 5 Business Days</span>
+</div>
+<div class="w-full h-2 rounded bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary-container rounded" style="width: 60%;"></div>
+</div>
+</div>
+</div>
+<!-- Performance Metric Pill Row -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="bg-surface-container p-space-sm rounded flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">1,482</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Closed This Semester</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">4.8 / 5</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Student Satisfaction</span>
+</div>
+</div>
+</div>
+<!-- Campus Quick Help Contact Strip -->
+<div class="bg-surface-container p-space-md rounded flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-base">support_agent</span>
+<span>Need telephone intake? Call Student Desk: Ext. 3100</span>
+</div>
+<span class="font-semibold text-primary">Mon–Fri 8AM–6PM</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Map Modal (Mocked for seamless exploration) -->
+<div class="fixed inset-0 z-50 bg-tertiary/60 backdrop-blur-sm hidden items-center justify-center p-space-md" id="mapModal">
+<div class="bg-surface-container-lowest rounded max-w-3xl w-full p-space-lg shadow-xl flex flex-col gap-space-md animate-fade-in">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">map</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Central Auditorium Floor Navigator</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Click any room sector to pin exact GPS and indoor grid tags</span>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded" onclick="toggleMapModal()" type="button">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+<div class="w-full h-80 bg-surface-container rounded relative overflow-hidden flex items-center justify-center" data-location="State University Central Auditorium, Campus Core" style="background-image: url('https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg')">
+<!-- SVG Interactive Floor Grid Overlay -->
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-[2px] flex items-center justify-center p-space-lg">
+<div class="bg-surface-container-lowest/95 p-space-lg rounded shadow-lg max-w-md text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-3xl text-primary mb-1">location_on</span>
+<span class="font-title-sm text-title-sm text-primary font-bold">Sector Pin Locked</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Hall B • Tier 1 Left Wing • Desk Cluster 4</p>
+<button class="mt-space-md px-space-lg py-space-xs rounded bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-secondary transition-colors" onclick="toggleMapModal()" type="button">
+              Confirm Coordinates
+            </button>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Coordinate Tag: 37.7749° N, 122.4194° W (Altitude 42m)</span>
+<button class="text-primary font-bold" onclick="toggleMapModal()" type="button">Close Navigator</button>
+</div>
+</div>
+</div>
+<!-- Toast Notification Template Container -->
+<div class="fixed bottom-space-lg right-space-lg z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="toastNotification">
+<div class="bg-primary text-on-primary px-space-lg py-space-md rounded shadow-xl flex items-center gap-space-md">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-lg">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold" id="toastTitle">Complaint Registered</span>
+<span class="font-body-sm text-body-sm opacity-90" id="toastMessage">Tracking token #UNI-2024-9120 generated.</span>
+</div>
+</div>
+</div>
+<!-- Client-side Interactive Logic -->
+<script>
+    function updateIdentityStyle(selectedRadio) {
+      const officialCard = document.getElementById('identity-official');
+      const anonCard = document.getElementById('identity-anonymous');
+
+      if (selectedRadio.value === 'official') {
+        officialCard.classList.remove('bg-surface-container-low');
+        officialCard.classList.add('bg-primary/5', 'shadow-sm');
+        anonCard.classList.remove('bg-primary/5', 'shadow-sm');
+        anonCard.classList.add('bg-surface-container-low');
+      } else {
+        anonCard.classList.remove('bg-surface-container-low');
+        anonCard.classList.add('bg-primary/5', 'shadow-sm');
+        officialCard.classList.remove('bg-primary/5', 'shadow-sm');
+        officialCard.classList.add('bg-surface-container-low');
+      }
+    }
+
+    function selectCategory(clickedCard, value) {
+      const allCards = document.querySelectorAll('.category-card');
+      allCards.forEach(card => {
+        card.classList.remove('bg-primary/5', 'shadow-sm');
+        card.classList.add('bg-surface-container-low');
+        const title = card.querySelector('span.font-label-lg');
+        if (title) {
+          title.classList.remove('text-primary');
+          title.classList.add('text-on-surface');
+        }
+      });
+
+      clickedCard.classList.remove('bg-surface-container-low');
+      clickedCard.classList.add('bg-primary/5', 'shadow-sm');
+      const currentTitle = clickedCard.querySelector('span.font-label-lg');
+      if (currentTitle) {
+        currentTitle.classList.remove('text-on-surface');
+        currentTitle.classList.add('text-primary');
+      }
+
+      const radio = clickedCard.querySelector('input[type="radio"]');
+      if (radio) radio.checked = true;
+    }
+
+    function selectUrgency(clickedCard) {
+      const allUrgency = document.querySelectorAll('.urgency-choice');
+      allUrgency.forEach(card => {
+        card.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        card.classList.add('bg-surface-container-low', 'hover:bg-surface-container');
+        const p = card.querySelector('p');
+        if (p) {
+          p.classList.remove('text-surface-container-lowest/80');
+          p.classList.add('text-on-surface-variant');
+        }
+        const title = card.querySelector('.font-label-lg');
+        if (title) title.classList.remove('text-white');
+      });
+
+      clickedCard.classList.remove('bg-surface-container-low', 'hover:bg-surface-container');
+      clickedCard.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+      const p = clickedCard.querySelector('p');
+      if (p) {
+        p.classList.remove('text-on-surface-variant');
+        p.classList.add('text-surface-container-lowest/80');
+      }
+
+      const radio = clickedCard.querySelector('input[type="radio"]');
+      if (radio) radio.checked = true;
+    }
+
+    function updateCharCount(input, counterId, max) {
+      const counter = document.getElementById(counterId);
+      if (counter) {
+        counter.textContent = input.value.length + '/' + max;
+      }
+    }
+
+    function toggleMapModal() {
+      const modal = document.getElementById('mapModal');
+      if (modal.classList.contains('hidden')) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      } else {
+        modal.classList.remove('flex');
+        modal.classList.add('hidden');
+      }
+    }
+
+    function upvoteTicket(btn) {
+      btn.innerHTML = '<span class="material-symbols-outlined text-base">check</span><span>Upvoted (+9)</span>';
+      btn.classList.add('text-secondary');
+      showToast('Support Registered', 'Your endorsement has been added to ticket #FAC-2024-8841.');
+    }
+
+    function handleFormSubmit() {
+      const submitBtn = document.getElementById('submitBtn');
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="material-symbols-outlined animate-spin text-base">sync</span><span>Transmitting...</span>';
+
+      setTimeout(() => {
+        submitBtn.innerHTML = '<span class="material-symbols-outlined text-base">done_all</span><span>Case Filed!</span>';
+        showToast('Submission Logged', 'Reference #UNI-2024-9120. SMS acknowledgment dispatched.');
+      }, 1200);
+    }
+
+    function showToast(title, message) {
+      const toast = document.getElementById('toastNotification');
+      const toastTitle = document.getElementById('toastTitle');
+      const toastMessage = document.getElementById('toastMessage');
+
+      toastTitle.textContent = title;
+      toastMessage.textContent = message;
+
+      toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 4500);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_-1px_6px_rgba(0,0,0,0.03)]"><div class="max-w-7xl mx-auto px-gutter-lg py-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm text-on-surface-variant font-label-md text-label-md"><span class="material-symbols-outlined text-primary text-base">verified_user</span><span>FERPA &amp; Whistleblower Protected • TLS 256-bit Encrypted • Anonymous reporting option available</span></div><div class="flex items-center gap-space-md text-on-surface-variant font-label-sm text-label-sm"><span>Institutional Integrity &amp; Student Ombudsperson Office</span><span>© 2024 State University</span></div></div></footer></body></html>

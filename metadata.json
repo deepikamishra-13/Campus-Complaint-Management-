@@ -1,0 +1,8 @@
+{
+  "name": "UniResolve",
+  "description": "State University Campus Care — grievance intake, SLA tracking, staff resolver triage portal, and campus transparency analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

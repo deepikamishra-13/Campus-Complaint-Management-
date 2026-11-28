@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>UniResolve - Campus Complaint &amp; Resolution System</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-error-container":"#93000a","inverse-primary":"#b6c4ff","on-secondary-fixed-variant":"#004395","on-primary-fixed-variant":"#264191","surface-container-lowest":"#ffffff","on-primary-fixed":"#00164e","secondary-fixed-dim":"#adc6ff","on-error":"#ffffff","secondary-container":"#2170e4","on-tertiary-container":"#9dadc6","on-tertiary-fixed-variant":"#38485d","surface-tint":"#4059aa","on-secondary":"#ffffff","tertiary":"#1b2b3f","surface-container-highest":"#e0e3e5","surface-bright":"#f7f9fb","error-container":"#ffdad6","surface-variant":"#e0e3e5","on-background":"#191c1e","surface-container-low":"#f2f4f6","primary-fixed":"#dce1ff","on-primary-container":"#90a8ff","on-tertiary":"#ffffff","tertiary-fixed":"#d3e4fe","on-secondary-fixed":"#001a42","error":"#ba1a1a","primary-container":"#1e3a8a","on-primary":"#ffffff","on-secondary-container":"#fefcff","on-surface-variant":"#444651","tertiary-container":"#314156","on-tertiary-fixed":"#0b1c30","outline-variant":"#c5c5d3","on-surface":"#191c1e","background":"#f7f9fb","primary":"#00236f","surface":"#f7f9fb","tertiary-fixed-dim":"#b7c8e1","primary-fixed-dim":"#b6c4ff","secondary-fixed":"#d8e2ff","surface-dim":"#d8dadc","secondary":"#0058be","surface-container-high":"#e6e8ea","inverse-on-surface":"#eff1f3","surface-container":"#eceef0","outline":"#757682","inverse-surface":"#2d3133"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-xl":"2.5rem","space-md":"1rem","gutter-lg":"2rem","gutter":"1.5rem","space-sm":"0.5rem","margin":"1.5rem","margin-lg":"3rem","margin-sm":"1rem","gutter-sm":"1rem","space-xs":"0.25rem","space-lg":"1.5rem"},fontFamily:{"title-sm":["Inter"],"headline-md":["Plus Jakarta Sans"],"body-lg":["Inter"],"body-sm":["Inter"],"headline-sm":["Plus Jakarta Sans"],"label-md":["Inter"],"headline-lg":["Plus Jakarta Sans"],"body-md":["Inter"],"label-lg":["Inter"],"headline-xl":["Plus Jakarta Sans"],"label-sm":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"title-md":["Plus Jakarta Sans"]},fontSize:{"title-sm":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-xl-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],"title-md":["18px",{"lineHeight":"26px","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-gutter-lg flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-lg flex-shrink-0"><div class="flex items-center gap-space-sm"><img alt="UniResolve Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCP4O_QSFtKwqvag4vH54v2b2UDDmwuYZzyWN30zsrchtw7exGi7fFkFs3GZhupoGX2e3e5UvEsTdqy7RIzpgjZeqhPpnC48sOoAtRngZme9cxj8hDWENErczcKmtsm3hiWClTqHS-2JOm91icaRZbfDdlEwMfNW3w1LQf0cErPVlXHJsBplCujreDSWVY7WQsFWxdK6BP3jIE6PzsdXL6awpW7SUdofnBhSBc7LkV5"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-primary leading-none">UniResolve</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-0.5">State University Campus Care</span></div></div><nav class="hidden xl:flex items-center gap-space-xs p-1 bg-surface-container-low rounded-xl" data-active-classes="bg-primary text-on-primary font-bold shadow-sm"><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="new-report" href="#">New Report</a><a aria-current="page" class="px-space-md py-space-sm rounded-lg transition-colors whitespace-nowrap bg-primary text-on-primary font-bold shadow-sm" data-path="track-my-reports" href="#">Track My Reports</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="staff-resolver-portal" href="#">Staff Resolver Portal</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-path="campus-transparency" href="#">Campus Transparency</a></nav></div><div class="flex items-center gap-space-md flex-shrink-0"><a class="hidden sm:flex items-center gap-space-xs px-space-md py-space-sm rounded-full bg-error-container text-on-error-container hover:bg-error hover:text-on-error transition-all font-label-lg text-label-lg" href="tel:4444"><span class="material-symbols-outlined text-base">emergency</span><span>Campus Security: Ext. 4444</span></a><div class="flex items-center gap-1 bg-surface-container-low px-space-xs py-1 rounded-lg"><button class="px-2 py-0.5 rounded font-label-sm text-label-sm text-primary font-bold bg-surface-container-lowest shadow-sm" type="button">EN</button><button class="px-2 py-0.5 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">ES</button><button class="px-2 py-0.5 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">中文</button></div><button aria-label="Notifications" class="relative p-2 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span></button><div class="flex items-center gap-space-sm pl-space-xs py-1 pr-space-md bg-surface-container-low rounded-full"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyxHjd3dDx7kHaJ42t1aQwu1l_PEq0W14raYeSTbIZ2HGuRfSlGRySYHx94KXbPZQ89JgGftnIKvalgFbutjcS_JoxNKH-Q-xRVAcjtw_Pduy_Axmgl6NRY6eyhqVKAFQzlleJiL9ysaIypH87iewf66NxIvhTr5lRlr3Q-MA5QWrqaTRM_pYxB2ufQx5RmwUK43VIV3NHRUIUcclxGymY940uYCMHsJS1nQ6Y-yQ"/><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface font-semibold leading-tight">Student Session</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Reg #2023-CS-0841</span></div></div></div></div></header><main class="w-full pt-20 bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- Subtle decorative ambient background elements -->
+<div class="relative w-full max-w-7xl mx-auto px-gutter-sm md:px-gutter-lg py-space-md">
+<!-- Top Meta Context Bar & Breadcrumb -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-base">folder_open</span>
+<span>My Reports</span>
+</a>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-primary font-bold tracking-wide">TKT-2024-8842</span>
+<span class="material-symbols-outlined text-xs">lock</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface text-label-sm font-label-sm">Sealed End-to-End</span>
+</nav>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-sm">print</span>
+<span>Export Case Dossier</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-error-container text-on-error-container hover:bg-error hover:text-on-error font-label-md text-label-md transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-sm">flag</span>
+<span>Escalate to Ombuds</span>
+</button>
+</div>
+</div>
+<!-- Main Ticket Summary Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-md p-space-md md:p-space-lg mb-space-lg relative overflow-hidden">
+<!-- Watermark Badge for institutional authority -->
+<div class="absolute -right-8 -top-8 w-44 h-44 rounded-full bg-primary/5 pointer-events-none flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/10 text-8xl">verified</span>
+</div>
+<div class="flex flex-col lg:flex-row lg:items-start justify-between gap-space-md relative z-10">
+<div class="flex-1 min-w-0">
+<div class="flex flex-wrap items-center gap-2 mb-space-xs">
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">handyman</span>
+              Maintenance &amp; Facilities
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-md text-label-md flex items-center gap-1 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span>
+              High Urgency
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md">
+              Hall 302 • 3rd Floor East
+            </span>
+</div>
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight text-balance mb-2">
+            Damaged Classroom Desks &amp; Faulty Ceiling Fan in Science Block Hall 302
+          </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+            Initial dispatch issued to inspect 3 structural desktop bracket failures posing snag risk to occupants, alongside high-vibration sparking fan unit over Lectern B.
+          </p>
+</div>
+<!-- Quick Meta Details Tile -->
+<div class="flex sm:flex-col justify-between sm:justify-start gap-space-sm bg-surface-container-low p-space-md rounded-xl sm:min-w-[260px] flex-shrink-0 shadow-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Reported On</span>
+<span class="font-title-sm text-title-sm text-on-surface">Oct 24, 2024 • 09:15 AM</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Tracking Pin</span>
+<div class="flex items-center gap-2 mt-0.5">
+<code class="font-title-sm text-title-sm bg-surface-container-lowest px-2 py-0.5 rounded text-primary font-bold tracking-widest shadow-sm">UNR-8842-SEC</code>
+<button class="text-on-surface-variant hover:text-primary transition-colors" onclick="navigator.clipboard.writeText('UNR-8842-SEC')" title="Copy Pin" type="button">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Privacy Protocol</span>
+<span class="font-label-md text-label-md text-secondary flex items-center gap-1 mt-0.5 font-semibold">
+<span class="material-symbols-outlined text-sm">shield</span>
+              De-identified Alias Enabled
+            </span>
+</div>
+</div>
+</div>
+<!-- Progressive Workflow Stepper Component -->
+<div class="mt-space-lg pt-space-lg bg-surface-container-low/50 rounded-xl p-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Operational Pipeline</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary">update</span>
+            Target resolution cycle: 24h
+          </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-sm relative">
+<!-- Stage 1 -->
+<div class="relative bg-surface-container-lowest p-space-sm rounded-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">STAGE 01</span>
+<span class="w-6 h-6 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm">check</span>
+</span>
+</div>
+<p class="font-title-sm text-title-sm text-on-surface leading-tight">Submitted</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Direct digital intake logged with photo telemetry.</p>
+</div>
+<div class="mt-3 pt-2 text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">schedule</span>
+<span>Oct 24, 09:15 AM</span>
+</div>
+</div>
+<!-- Stage 2 -->
+<div class="relative bg-surface-container-lowest p-space-sm rounded-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">STAGE 02</span>
+<span class="w-6 h-6 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm">check</span>
+</span>
+</div>
+<p class="font-title-sm text-title-sm text-on-surface leading-tight">In Review &amp; Triage</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Physical Works routed priority ticket to Facilities Workshop.</p>
+</div>
+<div class="mt-3 pt-2 text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">schedule</span>
+<span>Oct 24, 11:30 AM</span>
+</div>
+</div>
+<!-- Stage 3 (Current Active) -->
+<div class="relative bg-primary-container text-on-primary p-space-sm rounded-lg shadow-md flex flex-col justify-between overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider font-bold">STAGE 03 • ACTIVE</span>
+<span class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shadow">
+<span class="material-symbols-outlined text-sm animate-spin">refresh</span>
+</span>
+</div>
+<p class="font-title-sm text-title-sm text-on-primary leading-tight">Work Order In Progress</p>
+<p class="font-body-sm text-body-sm text-primary-fixed mt-1">Crew dispatched with hardware kits; electrician on-site.</p>
+</div>
+<div class="mt-3 pt-2 text-primary-fixed font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">engineering</span>
+<span>Oct 25, 08:45 AM • Dispatched</span>
+</div>
+</div>
+<!-- Stage 4 -->
+<div class="relative bg-surface-container-high/60 p-space-sm rounded-lg flex flex-col justify-between opacity-80">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">STAGE 04</span>
+<span class="w-6 h-6 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">lock_clock</span>
+</span>
+</div>
+<p class="font-title-sm text-title-sm text-on-surface leading-tight">Resolved &amp; Verified</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Awaiting post-completion sign-off &amp; quality check.</p>
+</div>
+<div class="mt-3 pt-2 text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">pending</span>
+<span>Estimated: Today, 01:00 PM</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Split View (Asymmetric 12-Column Grid) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT PANEL: Private Interaction & Reply Stream (7 Columns) -->
+<section class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Private Chat Stream Container -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md md:p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">forum</span>
+<h2 class="font-title-md text-title-md text-primary">Private Case Dialogue</h2>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Encrypted Direct Channel</span>
+</div>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm bg-surface-container-low p-space-sm rounded-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-lg flex-shrink-0">info</span>
+<span>Your personal identity is masked. Dispatched staff see you as <strong>Student #0841 (Reporter)</strong>.</span>
+</div>
+<!-- Message History Stream -->
+<div class="flex flex-col gap-space-md pt-2">
+<!-- Message 1: Staff Dispatcher -->
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs flex-shrink-0 shadow-sm">
+                MV
+              </div>
+<div class="flex-1 min-w-0">
+<div class="flex items-baseline justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-on-surface">Marcus Vance</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed">Physical Works Dept • Lead</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Yesterday 04:30 PM</span>
+</div>
+<div class="bg-surface-container-low text-on-surface p-space-sm rounded-xl rounded-tl-none shadow-sm font-body-md text-body-md">
+                  Replacement parts for the 3 broken desk brackets have been picked up from central inventory. Technician is on-site at Science Block Hall 302 assessing anchors.
+                </div>
+<div class="flex items-center gap-3 mt-1.5 ml-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs text-primary">done_all</span> Received &amp; Logged</span>
+</div>
+</div>
+</div>
+<!-- Message 2: Student Reply (Right aligned) -->
+<div class="flex items-start justify-end gap-3">
+<div class="flex-1 max-w-[85%] min-w-0 flex flex-col items-end">
+<div class="flex items-baseline gap-2 mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Yesterday 05:12 PM</span>
+<span class="font-title-sm text-title-sm text-secondary font-semibold">You (Student #0841)</span>
+</div>
+<div class="bg-secondary text-on-secondary p-space-sm rounded-xl rounded-tr-none shadow-sm font-body-md text-body-md text-left">
+                  Thank you! The fan switch also sparked yesterday during the 2 PM physics lab, so please check the wall socket assembly on the west wall pillar before reconnecting the circuit breaker.
+                </div>
+<div class="flex items-center gap-1 mt-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-xs text-secondary">visibility</span>
+<span>Read by Facilities Supervisor</span>
+</div>
+</div>
+<div class="w-9 h-9 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-xs flex-shrink-0 shadow-sm">
+                ME
+              </div>
+</div>
+<!-- Message 3: Staff Response -->
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs flex-shrink-0 shadow-sm">
+                MV
+              </div>
+<div class="flex-1 min-w-0">
+<div class="flex items-baseline justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-on-surface">Marcus Vance</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed">Physical Works Dept • Lead</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Today 08:50 AM</span>
+</div>
+<div class="bg-surface-container-low text-on-surface p-space-sm rounded-xl rounded-tl-none shadow-sm font-body-md text-body-md">
+                  Noted, electrical team notified to isolate the breaker switch on Panel E-4. We have isolated the switch plate and replacement thermal conduits are going in right now.
+                </div>
+<div class="mt-2 flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-surface-container-high text-on-surface text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-sm">attachment</span>
+<span>Safety_Lockout_Permit_302.pdf (142 KB)</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Message Composer Area -->
+<div class="mt-space-sm pt-space-md">
+<label class="block font-label-lg text-label-lg text-primary mb-2 flex items-center justify-between" for="studentReplyText">
+<span>Send Private Update / Add Incident Photos</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Markdown supported</span>
+</label>
+<div class="relative bg-surface-container-low rounded-xl p-space-sm shadow-inner focus-within:ring-2 focus-within:ring-secondary transition-all">
+<textarea class="w-full bg-transparent resize-none border-none outline-none font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/70" id="studentReplyText" placeholder="Provide additional observations, room access codes, or questions..." rows="3"></textarea>
+<div class="flex items-center justify-between pt-2">
+<div class="flex items-center gap-1">
+<button class="p-2 rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Attach Evidence Media" type="button">
+<span class="material-symbols-outlined text-lg">add_photo_alternate</span>
+</button>
+<button class="p-2 rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Add Document/PDF" type="button">
+<span class="material-symbols-outlined text-lg">attach_file</span>
+</button>
+<button class="p-2 rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" title="Voice Memo" type="button">
+<span class="material-symbols-outlined text-lg">mic</span>
+</button>
+<span class="text-xs text-on-surface-variant font-label-sm px-1.5 py-0.5 rounded bg-surface-container-highest">Secure TLS</span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-sm hover:shadow transition-all flex items-center gap-1.5" type="button">
+<span>Send Message</span>
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">shield</span>
+              All communications are retained for formal campus ombudsperson review under FERPA protocol.
+            </p>
+</div>
+</div>
+<!-- Evidence Attachment Preview Deck -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-title-sm text-title-sm text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">photo_library</span>
+              Evidence &amp; On-Site Photos (3)
+            </h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Inspected by Facilities</span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm">
+<div class="relative group rounded-lg overflow-hidden h-28 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close-up photograph of a cracked steel classroom desk bracket under fluorescent lighting in a university auditorium lecture hall, deep shadows, showing metallic fatigue." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB74-t_2Zdf2sxaZm5ePW-RpRXQtIgRJ3fe9GYAa3H1BuaRoLAnhpcbMRAOQIuVSjxcBMxjVbJcREpKIt9AkWko8j2Qr5_yhubi8HFsV-yHqZX44NhjwmxuNcuRioSadYCi3NolZgirPuJZkHasZhXttk2LTO-Oj1C_Clf-wMDr4UxTTlwnpMRaRzYfmaNrzpRaZinbP9RkpU_754_VE1VR_UtSb_HJa89Jrv2Qvgw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-1.5">
+<span class="text-white text-[11px] font-label-sm truncate">Desk #12 Bracket</span>
+</div>
+</div>
+<div class="relative group rounded-lg overflow-hidden h-28 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="High angle view of a university classroom ceiling fan motor casing with faint scorch marks near the mounting bracket and electrical cable conduits." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-Sa1gYajYuwkUJViIDrvcXW9m99lV9L5jMnpK7VrS7uWz-bt5yUTxd6S30u2SXoJRBEzs9tyHkprqhzUI8q74nPllKib5qDZUk35hjauFilQlE9zq0ShN6TJRVSQeBRS_P9qQkLBdI-0exUWIw9ckssgWaZsh6GitNEqqk1xAjCv_vbLj3cn_8naPZUIRhzquoBxrazWlaLIldaPlPXWfG1RSalgnLCJARahd5h4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-1.5">
+<span class="text-white text-[11px] font-label-sm truncate">Ceiling Fan Motor</span>
+</div>
+</div>
+<div class="relative group rounded-lg overflow-hidden h-28 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Wide perspective shot of Science Block Hall 302 lecture hall showing tiered wooden auditorium seating and yellow maintenance caution tape over two desks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUw2xCWoNAxrldSRJqdMgIiltiQHBGVU_KKqLiW3mKr63RXdJ4nH0neEN6xn0Re1cAryOYvitA6JyQADyXNt88CQ3dBx-vlRqflAOYFOWbGEEeOLjIcDV0mmCfSs_1x5CJudaRLlqldy_k_3WT7JD2U8bzZoWTUIhOEIZuzYyWumWaKAjXtVm6WcTCk7flmJILtVNNbuizcTHQjCX_mLDsFaSfACLaypZQxGACcJg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-1.5">
+<span class="text-white text-[11px] font-label-sm truncate">Hall 302 Perimeter</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- RIGHT PANEL: Case Logistics, Resolution Verification & Past Reports (5 Columns) -->
+<section class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Logistics & Resolution SLA Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-2">
+<span class="font-label-lg text-label-lg text-primary font-bold">Case Logistics &amp; SLA</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-semibold">Tier 1 Work Order</span>
+</div>
+<!-- Countdown Visual Display -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-3">
+<!-- Mini SVG Radial Progress -->
+<div class="relative w-12 h-12 flex-shrink-0">
+<svg class="w-12 h-12 -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-secondary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="82, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center font-bold text-xs text-primary font-headline-sm">
+                  82%
+                </div>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">Target Resolution SLA</p>
+<p class="font-title-sm text-title-sm text-on-surface font-bold">4 Hours Remaining</p>
+</div>
+</div>
+<span class="text-secondary font-label-md text-label-md bg-secondary-fixed/50 px-2 py-1 rounded">On Schedule</span>
+</div>
+<!-- Department Assignee List -->
+<div class="flex flex-col gap-2 pt-1 font-body-sm text-body-sm">
+<div class="flex items-center justify-between text-on-surface">
+<span class="text-on-surface-variant">Primary Handling Dept:</span>
+<span class="font-semibold text-right">Physical Plant &amp; Facilities</span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span class="text-on-surface-variant">Lead Specialist:</span>
+<span class="font-semibold text-right">Eng. Marcus Vance</span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span class="text-on-surface-variant">Dispatched Trade:</span>
+<span class="font-semibold text-right">Carpentry • Electrical Maint.</span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span class="text-on-surface-variant">Direct Office Phone:</span>
+<a class="text-secondary hover:underline font-semibold text-right" href="tel:555-0199">Ext. 2190 (Facilities)</a>
+</div>
+</div>
+</div>
+<!-- Post-Resolution Feedback Module (Preview / Actionable Verification) -->
+<div class="bg-primary text-on-primary rounded-xl shadow-md p-space-md relative overflow-hidden">
+<div class="absolute -right-10 -bottom-10 w-32 h-32 bg-secondary-container/20 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary-fixed text-lg">verified</span>
+<span class="font-label-lg text-label-lg font-bold tracking-wide uppercase text-secondary-fixed">Resolution Sign-Off Module</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-primary mb-1">
+            Was this issue addressed to your satisfaction?
+          </h3>
+<p class="font-body-sm text-body-sm text-primary-fixed mb-space-md">
+            Once technicians mark Stage 04 complete, your sign-off confirms the room is safe and locks the ticket.
+          </p>
+<!-- Star Rating Preview -->
+<div class="bg-primary-container p-space-sm rounded-lg mb-space-sm">
+<span class="font-label-sm text-label-sm text-primary-fixed block mb-1.5">Rate Facilities Responsiveness &amp; Speed:</span>
+<div class="flex items-center gap-2 text-secondary-fixed">
+<button aria-label="1 star" class="hover:scale-125 transition-transform" type="button"><span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">star</span></button>
+<button aria-label="2 stars" class="hover:scale-125 transition-transform" type="button"><span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">star</span></button>
+<button aria-label="3 stars" class="hover:scale-125 transition-transform" type="button"><span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">star</span></button>
+<button aria-label="4 stars" class="hover:scale-125 transition-transform" type="button"><span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">star</span></button>
+<button aria-label="5 stars" class="hover:scale-125 transition-transform text-white/40" type="button"><span class="material-symbols-outlined text-2xl">star</span></button>
+<span class="font-label-md text-label-md text-primary-fixed ml-2">4.0 / 5.0</span>
+</div>
+</div>
+<!-- Action Buttons for Verification -->
+<div class="flex flex-col gap-2">
+<button class="w-full py-2.5 rounded-lg bg-secondary-container hover:bg-secondary text-on-secondary-container font-label-lg text-label-lg font-bold shadow transition-all flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-sm">thumb_up</span>
+<span>Confirm &amp; Sign-Off Resolution</span>
+</button>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2 rounded-lg bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 text-on-primary font-label-sm text-label-sm transition-colors text-center" type="button">
+                Issue Persists
+              </button>
+<button class="py-2 rounded-lg bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 text-on-primary font-label-sm text-label-sm transition-colors text-center" type="button">
+                Request Re-Inspection
+              </button>
+</div>
+</div>
+</div>
+<!-- Student's Past Reports History Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-title-sm text-title-sm text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">history</span>
+              My Past Submissions
+            </h3>
+<a class="font-label-sm text-label-sm text-secondary hover:underline" href="#">View All (6)</a>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Past Case Item 1 -->
+<a class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors block" href="#">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm font-bold text-primary">TKT-2024-8109</span>
+<span class="px-2 py-0.5 rounded-full bg-[#D1FAE5] text-[#065F46] font-label-sm text-label-sm font-semibold">Resolved</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                Wi-Fi blindspot in Campus Library Level 2 Study Carrels
+              </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mt-1">Closed on Oct 11, 2024</span>
+</a>
+<!-- Past Case Item 2 -->
+<a class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors block" href="#">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm font-bold text-primary">TKT-2024-7492</span>
+<span class="px-2 py-0.5 rounded-full bg-[#D1FAE5] text-[#065F46] font-label-sm text-label-sm font-semibold">Resolved</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                Overcharged textbook voucher refund request
+              </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mt-1">Closed on Sep 29, 2024</span>
+</a>
+<!-- Past Case Item 3 -->
+<a class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors block" href="#">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm font-bold text-primary">TKT-2024-6991</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">Archived</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                Dormitory Hot Water Regulator valve failure - Unit 4B
+              </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mt-1">Closed on Aug 18, 2024</span>
+</a>
+</div>
+</div>
+<!-- Campus Ombuds Notice Footer Box -->
+<div class="p-space-sm bg-surface-container-low rounded-xl flex items-start gap-2.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-xl flex-shrink-0 mt-0.5">policy</span>
+<div class="flex flex-col font-body-sm text-body-sm">
+<span class="font-bold text-on-surface font-label-md text-label-md">Need Confidential Ombudsperson Mediation?</span>
+<span class="text-xs mt-0.5">If this maintenance issue is linked to safety retaliations or accessibility violations, schedule a neutral third-party session anytime.</span>
+<a class="text-secondary hover:underline font-label-sm text-label-sm mt-1.5 font-bold flex items-center gap-1" href="#">
+<span>Book Ombuds Consult</span>
+<span class="material-symbols-outlined text-xs">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive handling for the reply button
+  document.addEventListener('DOMContentLoaded', () => {
+    const textarea = document.getElementById('studentReplyText');
+    const sendBtn = textarea?.closest('div')?.querySelector('button:last-child');
+    
+    if (sendBtn && textarea) {
+      sendBtn.addEventListener('click', () => {
+        const text = textarea.value.trim();
+        if (!text) {
+          textarea.focus();
+          return;
+        }
+        
+        // Visual acknowledgment toast or feedback
+        sendBtn.innerHTML = '<span class="material-symbols-outlined text-sm animate-spin">sync</span> Sending...';
+        sendBtn.disabled = true;
+        
+        setTimeout(() => {
+          textarea.value = '';
+          sendBtn.innerHTML = '<span>Message Dispatched</span><span class="material-symbols-outlined text-sm">done</span>';
+          setTimeout(() => {
+            sendBtn.innerHTML = '<span>Send Message</span><span class="material-symbols-outlined text-sm">send</span>';
+            sendBtn.disabled = false;
+          }, 2000);
+        }, 800);
+      });
+    }
+  });
+</script></main><footer class="w-full bg-surface-container-lowest shadow-[0_-1px_6px_rgba(0,0,0,0.03)]"><div class="max-w-7xl mx-auto px-gutter-lg py-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm text-on-surface-variant font-label-md text-label-md"><span class="material-symbols-outlined text-primary text-base">verified_user</span><span>FERPA &amp; Whistleblower Protected • TLS 256-bit Encrypted • Anonymous reporting option available</span></div><div class="flex items-center gap-space-md text-on-surface-variant font-label-sm text-label-sm"><span>Institutional Integrity &amp; Student Ombudsperson Office</span><span>© 2024 State University</span></div></div></footer></body></html>

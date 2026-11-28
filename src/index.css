@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Dark-First Midnight Slate & Cobalt Theme */
+  --color-primary: #2563eb;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1d4ed8;
+  --color-on-primary-container: #dbeafe;
+  --color-primary-fixed: #bfdbfe;
+  --color-primary-fixed-dim: #93c5fd;
+  --color-on-primary-fixed: #0f172a;
+  --color-on-primary-fixed-variant: #1e3a8a;
+  --color-inverse-primary: #93c5fd;
+
+  --color-secondary: #60a5fa;
+  --color-on-secondary: #0b1120;
+  --color-secondary-container: #3b82f6;
+  --color-on-secondary-container: #ffffff;
+  --color-secondary-fixed: #1e3a8a;
+  --color-secondary-fixed-dim: #1e40af;
+  --color-on-secondary-fixed: #dbeafe;
+  --color-on-secondary-fixed-variant: #bfdbfe;
+
+  --color-tertiary: #1e293b;
+  --color-on-tertiary: #f1f5f9;
+  --color-tertiary-container: #334155;
+  --color-on-tertiary-container: #cbd5e1;
+  --color-tertiary-fixed: #1e293b;
+  --color-tertiary-fixed-dim: #334155;
+  --color-on-tertiary-fixed: #e2e8f0;
+  --color-on-tertiary-fixed-variant: #cbd5e1;
+
+  --color-error: #f87171;
+  --color-on-error: #2a0a0a;
+  --color-error-container: #3f1518;
+  --color-on-error-container: #fecaca;
+
+  --color-surface: #0b1120;
+  --color-surface-bright: #162033;
+  --color-surface-dim: #070b14;
+  --color-surface-variant: #1e293b;
+  --color-surface-tint: #60a5fa;
+  --color-surface-container-lowest: #111827;
+  --color-surface-container-low: #172033;
+  --color-surface-container: #1e293b;
+  --color-surface-container-high: #263349;
+  --color-surface-container-highest: #334155;
+
+  --color-background: #0b1120;
+  --color-on-background: #f1f5f9;
+  --color-on-surface: #f1f5f9;
+  --color-on-surface-variant: #94a3b8;
+  --color-outline: #64748b;
+  --color-outline-variant: #293548;
+  --color-inverse-surface: #f1f5f9;
+  --color-inverse-on-surface: #0f172a;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    color-scheme: dark;
+    overscroll-behavior: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
